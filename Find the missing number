@@ -1,0 +1,4 @@
+nums = sorted([1,6,7,8,4,3,5])
+for i in range(nums[0], nums[-1]):
+    if i not in nums:
+        print(i)
